@@ -1,0 +1,54 @@
+/* Component Specific Style  */
+
+.title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+    color: gold;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+
+  p{
+    text-align: center;
+  }
+
+  .homebtnContainer {
+    display: flex;
+    flex-direction: column;  
+    align-items: center;     
+    justify-content: center; 
+    padding: 2rem;
+    min-height: 30vh;        
+  }
+  
+  .homebtn{
+    padding: 2rem 3rem 2rem 3rem;
+    border-radius: 50px;
+  }
+  
+  /* Navbar Styling */
+
+  .navbar {
+    background-color: var(--color-primary);
+    padding: 16px 32px;
+    display: flex;
+    gap: 20px;
+  }
+  
+  .nav-link {
+    color: var(--color-accent);
+    font-weight: bold;
+    font-size: 1.2rem;
+    text-decoration: none;
+  }
+  
+  .nav-link:hover {
+    text-decoration: underline !important; 
+  }
+  
